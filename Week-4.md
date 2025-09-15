@@ -41,3 +41,18 @@ program can’t get it
 programs  
 * Organization: Programs think they’re organized, but
 physical memory can be optimized for space
+
+
+## Processes
+  
+A process is a program execution handled by the CPU.   
+* A process required a number of recourses to start up, including Processor time, Memory, I/O Devices and Files.  
+To properly Manage processes, the OS must process creation and termination of the processes.  
+Sometimes, processes don't really close on their own, thus making you do a manual shutdown of one process.  
+An OS needs to control process progress, also setting priorities for the users on one's OS. This is called Process Scheduling.  
+The OS must interrupt/Exception handling. Forcing a crash for certain things that might take up too much power.
+  
+## Process Implementation  
+Each entry in the PCB contains the following info.  
+* Process State
+* Process ID
